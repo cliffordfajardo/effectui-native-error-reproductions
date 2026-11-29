@@ -1,0 +1,26 @@
+{
+  "name": "effectui-native-error-reproductions",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "description": "Minimal Vitest reproductions for bugs encountered in @effect/ui-native and @effect/ui/testing",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "repro:test": "vitest run"
+  },
+  "dependencies": {
+    "@effect/ui": "https://pkg.pr.new/Effect-TS/ui/@effect/ui@77391ee5",
+    "@effect/ui-native": "https://pkg.pr.new/Effect-TS/ui/@effect/ui-native@77391ee5",
+    "effect": "^4.1.6",
+    "react-native": "0.88.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "flow-remove-types": "^2.343.0",
+    "sucrase": "^3.35.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.6",
+    "vitest": "^5.1.1"
+  }
+}
