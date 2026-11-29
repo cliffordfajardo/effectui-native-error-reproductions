@@ -52,7 +52,7 @@ const makePanHarness = () => {
 
   const node = host.createElement("view")
   host.setProp(node, "pan", { axis: "x", threshold: 6 })
-  const endGestures: Array<Pan.Gesture> = []
+  const endGestures: Array<{ readonly dx: number; readonly vx: number }> = []
   host.setEvents(
     node,
     {
@@ -60,10 +60,12 @@ const makePanHarness = () => {
       panEnd: () => undefined
     },
     (event, _handler, payload) => {
-      if (event === "panEnd") endGestures.push(payload as Pan.Gesture)
+      if (event === "panEnd") {
+        endGestures.push(payload as { readonly dx: number; readonly vx: number })
+      }
       return true
     },
-    { pan: { axis: "x", threshold: 6 } }
+    {}
   )
   host.insertBefore(root, node, undefined)
   host.commit?.()

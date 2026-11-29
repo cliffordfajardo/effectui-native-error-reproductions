@@ -1,9 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/tsconfig",
   "include": [
-    "01-*/**/*.ts",
-    "02-*/**/*.ts",
-    "03-*/**/*.ts",
+    "0*-*/**/*.ts",
+    "1*-*/**/*.ts",
     "vitest.config.ts"
   ],
   "compilerOptions": {
